@@ -90,10 +90,6 @@ class AbstractCatalogBrain(Record, Implicit):
 
         return parent.restrictedTraverse(path[-1])
 
-    def getRID(self):
-        """Return the record ID for this object."""
-        return self.data_record_id_
-
 
 class NoBrainer:
     """ This is an empty class to use when no brain is specified. """
