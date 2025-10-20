@@ -389,9 +389,6 @@ class ZCatalog(Folder, Persistent, Implicit):
         if isinstance(ids, str):
             ids = (ids, )
 
-        for name in ids:
-            self.delIndex(name)
-
         if REQUEST and RESPONSE:
             RESPONSE.redirect(
                 URL1
