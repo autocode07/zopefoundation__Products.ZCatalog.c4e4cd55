@@ -363,7 +363,7 @@ class ZCatalog(Folder, Persistent, Implicit):
         for name in names:
             self.delColumn(name)
 
-        if REQUEST and RESPONSE:
+        if RESPONSE and REQUEST:
             RESPONSE.redirect(
                 URL1
                 + '/manage_catalogSchema?manage_tabs_message=Column%20Deleted')
