@@ -300,11 +300,6 @@ class ZCatalog(Folder, Persistent, Implicit):
         """ clears the whole enchilada """
         self._catalog.clear()
 
-        if REQUEST and RESPONSE:
-            RESPONSE.redirect(URL1 + (
-                '/manage_catalogAdvanced?'
-                'manage_tabs_message=Catalog%20Cleared'))
-
     @security.protected(manage_zcatalog_entries)
     def manage_catalogFoundItems(self, REQUEST, RESPONSE, URL2, URL1,
                                  obj_metatypes=None,
